@@ -7,7 +7,6 @@ namespace APIs.DAL
     {
         public API_Authentication() { }
         public API_Authentication(DbContextOptions<API_Authentication> options) : base(options) { }
-
         public DbSet<Customer> Customer { get; set; }
     }
 }
