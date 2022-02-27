@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
 
-namespace APIs.Models
+namespace APIs_BAL
 {
     public class Project
     {

@@ -1,4 +1,4 @@
-﻿namespace APIs.Models
+﻿namespace APIs_BAL
 {
     public class Customer
     {

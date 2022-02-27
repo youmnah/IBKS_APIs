@@ -28,4 +28,9 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.2.3" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\APIs_BAL\APIs_BAL.csproj" />
+    <ProjectReference Include="..\APIs_DAL\APIs_DAL.csproj" />
+  </ItemGroup>
+
 </Project>
