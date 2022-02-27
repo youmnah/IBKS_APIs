@@ -6,8 +6,9 @@ namespace APIs.Controllers
     [ApiController]
     public class CustomersController : ControllerBase
     {
+
         [HttpGet("Customer_Login")]
-        public ActionResult<int> Customer_Login()
+        public ActionResult<int> CustomerLogin()
         {
             int CustomerID = 0;
             if (HttpContext.Items["CustomerID"] != null)
